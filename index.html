@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprende a Programar desde Cero - Roadmap & Demo</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>DevStart</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="#welcome" class="nav-item active" data-tab="welcome">
+                    <i class="fa-solid fa-house"></i> Inicio
+                </a>
+                <a href="#git-github" class="nav-item" data-tab="git-github">
+                    <i class="fa-brands fa-github"></i> Git & GitHub
+                </a>
+                <a href="#backend" class="nav-item" data-tab="backend">
+                    <i class="fa-solid fa-server"></i> Firebase & Supabase
+                </a>
+                <a href="#deploy" class="nav-item" data-tab="deploy">
+                    <i class="fa-solid fa-cloud-arrow-up"></i> Netlify & Hosting
+                </a>
+                <a href="#responsive" class="nav-item" data-tab="responsive">
+                    <i class="fa-solid fa-mobile-screen-button"></i> Web & Móvil
+                </a>
+                <a href="#practice" class="nav-item" data-tab="practice">
+                    <i class="fa-solid fa-code"></i> Práctica Interactiva
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <p>Tu viaje de aprendizaje</p>
+                <div class="progress-bar-container">
+                    <div class="progress-bar" id="learningProgress" style="width: 20%;"></div>
+                </div>
+                <span class="progress-text">20% Completado</span>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="top-header">
+                <button class="mobile-toggle" id="mobileToggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                <h1>Guía Interactiva de Desarrollo</h1>
+                <div class="theme-toggle" id="themeToggle">
+                    <i class="fa-solid fa-moon"></i>
+                </div>
+            </header>
+
+            <!-- Tab: Welcome -->
+            <section id="welcome" class="tab-content active">
+                <div class="hero-section">
+                    <h2>¡Bienvenido al mundo del desarrollo de software!</h2>
+                    <p>Has elegido una combinación excelente de herramientas modernas. Esta guía interactiva te enseñará qué es cada herramienta y cómo conectarlas para crear aplicaciones web y móviles responsivas de nivel profesional.</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary" onclick="switchTab('git-github')">Comenzar Ruta <i class="fa-solid fa-arrow-right"></i></button>
+                        <a href="https://github.com" target="_blank" class="btn btn-secondary">Crear cuenta de GitHub</a>
+                    </div>
+                </div>
+
+                <div class="cards-grid">
+                    <div class="card">
+                        <div class="card-icon" style="background: rgba(240, 80, 50, 0.1); color: #F05032;">
+                            <i class="fa-brands fa-git-alt"></i>
+                        </div>
+                        <h3>Control de Versiones</h3>
+                        <p>Aprende Git para guardar el historial de tu código y GitHub para colaborar en la nube.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon" style="background: rgba(26, 115, 232, 0.1); color: #1a73e8;">
+                            <i class="fa-solid fa-database"></i>
+                        </div>
+                        <h3>Bases de Datos y Backend</h3>
+                        <p>Firebase y Supabase te dan base de datos, autenticación de usuarios y archivos listos para usar.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon" style="background: rgba(32, 201, 151, 0.1); color: #20c997;">
+                            <i class="fa-solid fa-globe"></i>
+                        </div>
+                        <h3>Despliegue y Hosting</h3>
+                        <p>Netlify publica tu frontend en internet de forma automática cada vez que subes código a GitHub.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon" style="background: rgba(155, 89, 182, 0.1); color: #9b59b6;">
+                            <i class="fa-solid fa-crop-simple"></i>
+                        </div>
+                        <h3>Diseño Responsivo</h3>
+                        <p>Crea interfaces que se adapten mágicamente a celulares, tablets y computadoras de escritorio.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab: Git & GitHub -->
+            <section id="git-github" class="tab-content">
+                <div class="section-header">
+                    <h2><i class="fa-brands fa-git-alt" style="color: #F05032;"></i> Git & GitHub: Control de Versiones</h2>
+                    <p>Git es una máquina del tiempo para tu código. GitHub es la red social donde guardas tu código en la nube.</p>
+                </div>
+
+                <div class="grid-2col">
+                    <div class="interactive-panel">
+                        <h3>Conceptos Clave</h3>
+                        <ul class="concept-list">
+                            <li>
+                                <div class="checkbox-wrapper">
+                                    <input type="checkbox" id="c1" class="task-checkbox" data-weight="15">
+                                    <label for="c1"><strong>Repository (Repositorio):</strong> La carpeta de tu proyecto controlada por Git.</label>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="checkbox-wrapper">
+                                    <input type="checkbox" id="c2" class="task-checkbox" data-weight="15">
+                                    <label for="c2"><strong>Commit:</strong> Una "foto" o captura guardada de tu código en un momento específico.</label>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="checkbox-wrapper">
+                                    <input type="checkbox" id="c3" class="task-checkbox" data-weight="15">
+                                    <label for="c3"><strong>Push:</strong> Subir tus capturas locales (commits) a tu servidor remoto en GitHub.</label>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="checkbox-wrapper">
+                                    <input type="checkbox" id="c4" class="task-checkbox" data-weight="15">
+                                    <label for="c4"><strong>Pull:</strong> Traer los cambios más recientes desde GitHub a tu computadora.</label>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="terminal-container">
+                        <div class="terminal-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="terminal-title">Terminal Git Bash</span>
+                        </div>
+                        <div class="terminal-body">
+                            <p class="comment"># 1. Inicializa tu proyecto local</p>
+                            <p class="command"><span class="prompt">$</span> git init</p>
+                            <p class="comment"># 2. Agrega todos tus archivos para la foto</p>
+                            <p class="command"><span class="prompt">$</span> git add .</p>
+                            <p class="comment"># 3. Guarda la foto con un mensaje descriptivo</p>
+                            <p class="command"><span class="prompt">$</span> git commit -m "Mi primer commit"</p>
+                            <p class="comment"># 4. Vincula tu repositorio local con GitHub</p>
+                            <p class="command"><span class="prompt">$</span> git remote add origin https://github.com/TU_USUARIO/TU_REPOSITORIO.git</p>
+                            <p class="comment"># 5. Sube tu código</p>
+                            <p class="command"><span class="prompt">$</span> git push -u origin main</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab: Backend (Firebase & Supabase) -->
+            <section id="backend" class="tab-content">
+                <div class="section-header">
+                    <h2><i class="fa-solid fa-server" style="color: #f5820d;"></i> Firebase & Supabase: El Motor del Sistema</h2>
+                    <p>Ambos son servicios Backend-as-a-Service (BaaS). Te ahorran escribir código de servidor complejo (NodeJS, Python, PHP) y configurar servidores físicos.</p>
+                </div>
+
+                <div class="comparison-grid">
+                    <!-- Firebase -->
+                    <div class="comparison-card firebase-card">
+                        <div class="brand-header">
+                            <img src="https://img.icons8.com/color/48/firebase.png" alt="Firebase Logo">
+                            <h3>Google Firebase</h3>
+                        </div>
+                        <p>Ideal para aplicaciones en tiempo real (chats, juegos) y desarrollo móvil nativo de alta velocidad.</p>
+                        <ul>
+                            <li><i class="fa-solid fa-circle-check"></i> Base de datos NoSQL estructurada en documentos (Firestore).</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Autenticación social (Google, Apple, Facebook).</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Notificaciones Push nativas excepcionales para móvil.</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Cloud Functions (código que corre en respuesta a eventos).</li>
+                        </ul>
+                    </div>
+
+                    <!-- Supabase -->
+                    <div class="comparison-card supabase-card">
+                        <div class="brand-header">
+                            <img src="https://supabase.com/detail-pages/brand-assets/logo-preview.png" alt="Supabase Logo" style="height: 48px; object-fit: contain;">
+                            <h3>Supabase (Open Source)</h3>
+                        </div>
+                        <p>La alternativa de código abierto a Firebase. Basado en la potente base de datos relacional PostgreSQL.</p>
+                        <ul>
+                            <li><i class="fa-solid fa-circle-check"></i> SQL Real (PostgreSQL) con relaciones fuertes y consultas potentes.</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Autenticación de usuario con políticas de seguridad a nivel de fila (RLS).</li>
+                            <li><i class="fa-solid fa-circle-check"></i> APIs generadas automáticamente (REST y GraphQL).</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Suscripción en tiempo real a tablas específicas de la base de datos.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="interactive-panel" style="margin-top: 2rem;">
+                    <h3>¿Cuál elegir?</h3>
+                    <p><strong>Elige Firebase si:</strong> Vas a programar una app móvil y necesitas integraciones sencillas, notificaciones push nativas rápidas y base de datos flexible tipo JSON.</p>
+                    <p><strong>Elige Supabase si:</strong> Tu aplicación tiene datos muy estructurados (ej. usuarios, productos, compras que se relacionan entre sí) y prefieres usar SQL tradicional.</p>
+                </div>
+            </section>
+
+            <!-- Tab: Netlify -->
+            <section id="deploy" class="tab-content">
+                <div class="section-header">
+                    <h2><i class="fa-solid fa-cloud-arrow-up" style="color: #00AD9F;"></i> Netlify: Publica tu Aplicación Web al Instante</h2>
+                    <p>Netlify se conecta a tu repositorio de GitHub. Cada vez que haces un <code>git push</code>, Netlify descarga tu código nuevo, lo construye y lo publica en internet en segundos. ¡Totalmente gratis!</p>
+                </div>
+
+                <div class="steps-flow">
+                    <div class="step-card">
+                        <div class="step-num">1</div>
+                        <h4>Conecta con GitHub</h4>
+                        <p>Inicia sesión en Netlify y selecciona tu repositorio de GitHub.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-num">2</div>
+                        <h4>Configura la Compilación</h4>
+                        <p>Indica la carpeta de salida (por ejemplo, <code>dist</code> o deja en blanco para sitios web básicos de HTML/CSS/JS).</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-num">3</div>
+                        <h4>¡Listo! App en línea</h4>
+                        <p>Netlify te asignará un subdominio gratuito (ej. <code>mi-proyecto.netlify.app</code>) y certificado SSL seguro (HTTPS).</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab: Responsive Web & Móvil -->
+            <section id="responsive" class="tab-content">
+                <div class="section-header">
+                    <h2><i class="fa-solid fa-mobile-screen-button" style="color: #9b59b6;"></i> Desarrollo Responsivo Web y Móvil</h2>
+                    <p>Tu aplicación debe verse espectacular en cualquier pantalla: desde un reloj inteligente hasta un monitor ultra ancho de 4K.</p>
+                </div>
+
+                <div class="grid-2col">
+                    <div class="concept-card">
+                        <h3>1. Web Responsiva (CSS)</h3>
+                        <p>Usamos CSS moderno para acomodar elementos dinámicamente según la pantalla:</p>
+                        <ul>
+                            <li><strong>Media Queries:</strong> Reglas CSS que aplican estilos específicos basados en el ancho de la pantalla (ej. celulares <code>max-width: 768px</code>).</li>
+                            <li><strong>Flexbox:</strong> Ideal para alinear elementos en fila o columna de forma elástica.</li>
+                            <li><strong>CSS Grid:</strong> Ideal para crear cuadrículas complejas que cambian de filas a columnas en móvil.</li>
+                        </ul>
+                    </div>
+
+                    <div class="concept-card">
+                        <h3>2. Desarrollo Web vs. Móvil</h3>
+                        <p>Para programar un sistema que funcione en ambos mundos, tienes 3 opciones principales:</p>
+                        <div class="tech-options">
+                            <span class="badge">PWA (Progressive Web Apps)</span>
+                            <span class="badge">React Native</span>
+                            <span class="badge">Flutter</span>
+                        </div>
+                        <p style="margin-top: 1rem;">Una **PWA** es un sitio web que el usuario puede "instalar" en su celular como si fuera una app nativa. Es el camino más fácil cuando empiezas desde cero.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab: Práctica Interactiva -->
+            <section id="practice" class="tab-content">
+                <div class="section-header">
+                    <h2><i class="fa-solid fa-code"></i> Práctica Interactiva: Simulador de Git & CSS</h2>
+                    <p>Haz clic en los botones para simular comandos Git y ver el resultado del diseño responsivo en vivo.</p>
+                </div>
+
+                <div class="grid-2col">
+                    <!-- Git Simulator -->
+                    <div class="interactive-panel">
+                        <h3>Simulador de Consola Git</h3>
+                        <p>Agrega archivos a tu área de preparación y haz un commit virtual.</p>
+                        <div class="sim-controls">
+                            <button class="btn btn-secondary btn-sm" id="btnGitAdd">git add .</button>
+                            <button class="btn btn-secondary btn-sm" id="btnGitCommit" disabled>git commit -m "cambios"</button>
+                            <button class="btn btn-primary btn-sm" id="btnGitPush" disabled>git push origin main</button>
+                        </div>
+                        <div class="sim-console" id="gitConsole">
+                            <p>&gt; Esperando comando...</p>
+                        </div>
+                    </div>
+
+                    <!-- CSS Responsive Simulator -->
+                    <div class="interactive-panel">
+                        <h3>Simulador de Pantalla (Responsivo)</h3>
+                        <p>Cambia el tamaño de la previsualización del layout inferior:</p>
+                        <div class="sim-controls">
+                            <button class="btn btn-secondary btn-sm" onclick="resizeSim('mobile')">Móvil (360px)</button>
+                            <button class="btn btn-secondary btn-sm" onclick="resizeSim('tablet')">Tablet (768px)</button>
+                            <button class="btn btn-secondary btn-sm" onclick="resizeSim('desktop')">Escritorio (100%)</button>
+                        </div>
+                        <div class="sim-preview-container">
+                            <div class="sim-preview" id="simPreview">
+                                <div class="sim-grid">
+                                    <div class="sim-box header">Cabecera</div>
+                                    <div class="sim-box sidebar">Lateral</div>
+                                    <div class="sim-box main">Contenido Principal</div>
+                                    <div class="sim-box footer">Pie de página</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
